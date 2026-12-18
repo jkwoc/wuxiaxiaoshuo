@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>红尘奇缘·逍遥卷 | 鸿篇武侠设定与剧情志</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <div class="ink-bg"></div>
+
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="seal-mark">逍遥卷</div>
+      <h1 id="site-title">红尘奇缘·逍遥卷</h1>
+      <p class="subtitle" id="site-subtitle">鸿篇武侠设定与剧情志</p>
+      <p class="tagline" id="site-tagline">一曲古筝惊红尘，万丈江湖几痴情。明争暗斗藏棋局，风月刀光见人心。</p>
+      <nav class="main-nav" role="tablist">
+        <button class="nav-btn active" data-tab="characters">人物志</button>
+        <button class="nav-btn" data-tab="worldbuilding">江湖势力</button>
+        <button class="nav-btn" data-tab="chapters">剧情选段</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- 人物志 -->
+    <section id="tab-characters" class="tab-panel active">
+      <div class="section-header">
+        <h2>红尘人物志</h2>
+        <div class="filter-bar" id="character-filters">
+          <button class="filter-btn active" data-filter="all">全部人物</button>
+          <button class="filter-btn" data-filter="核心主角">核心主角</button>
+          <button class="filter-btn" data-filter="终生红颜">终生红颜</button>
+          <button class="filter-btn" data-filter="红尘意难平">红尘意难平</button>
+          <button class="filter-btn" data-filter="禁忌羁绊">禁忌羁绊</button>
+        </div>
+      </div>
+      <div class="character-grid" id="character-grid"></div>
+    </section>
+
+    <!-- 江湖势力 -->
+    <section id="tab-worldbuilding" class="tab-panel">
+      <div class="section-header">
+        <h2>江湖版图与前尘旧案</h2>
+      </div>
+      <div class="faction-grid" id="faction-grid"></div>
+    </section>
+
+    <!-- 剧情选段 -->
+    <section id="tab-chapters" class="tab-panel">
+      <div class="section-header">
+        <h2>剧情试写选段</h2>
+      </div>
+      <div class="reader-layout">
+        <aside class="chapter-list" id="chapter-list"></aside>
+        <article class="chapter-reader" id="chapter-reader"></article>
+      </div>
+    </section>
+  </main>
+
+  <!-- 人物详情弹窗 -->
+  <div class="modal-overlay" id="char-modal" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true">
+      <button class="modal-close" id="modal-close" aria-label="关闭">&times;</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <p>《红尘奇缘·逍遥卷》共创设定档案库 · <span id="site-meta-version">v1.0</span></p>
+  </footer>
+
+  <script src="assets/js/fallback-data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
