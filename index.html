@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>红尘奇缘·逍遥卷 | 鸿篇武侠设定与剧情志</title>
+  <title>红尘奇缘·逍遥卷 | 鸿篇武侠设定与正文连载</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&display=swap" rel="stylesheet">
@@ -19,16 +19,38 @@
       <p class="subtitle" id="site-subtitle">鸿篇武侠设定与剧情志</p>
       <p class="tagline" id="site-tagline">一曲古筝惊红尘，万丈江湖几痴情。明争暗斗藏棋局，风月刀光见人心。</p>
       <nav class="main-nav" role="tablist">
-        <button class="nav-btn active" data-tab="characters">人物志</button>
+        <button class="nav-btn active" data-tab="novel">正文连载</button>
+        <button class="nav-btn" data-tab="characters">人物志</button>
         <button class="nav-btn" data-tab="worldbuilding">江湖势力</button>
-        <button class="nav-btn" data-tab="chapters">剧情选段</button>
+        <button class="nav-btn" data-tab="chapters">试写选段</button>
       </nav>
     </div>
   </header>
 
   <main class="container">
-    <!-- 人物志 -->
-    <section id="tab-characters" class="tab-panel active">
+    <!-- 正文连载（纲举目张） -->
+    <section id="tab-novel" class="tab-panel active">
+      <div class="section-header">
+        <h2>正文连载 · 纲举目张</h2>
+        <div class="reader-toolbar">
+          <span class="toolbar-label" id="novel-stats">加载中……</span>
+          <div class="font-size-controls" aria-label="字号调节">
+            <button class="size-btn" data-size="sm">小</button>
+            <button class="size-btn active" data-size="md">中</button>
+            <button class="size-btn" data-size="lg">大</button>
+          </div>
+        </div>
+      </div>
+      <div class="novel-layout">
+        <aside class="toc-sidebar" id="novel-toc"></aside>
+        <article class="novel-reader font-md" id="novel-reader">
+          <div class="reader-loading">正在展开卷轴……</div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 人物志（一人一档动态加载） -->
+    <section id="tab-characters" class="tab-panel">
       <div class="section-header">
         <h2>红尘人物志</h2>
         <div class="filter-bar" id="character-filters">
@@ -37,6 +59,7 @@
           <button class="filter-btn" data-filter="终生红颜">终生红颜</button>
           <button class="filter-btn" data-filter="红尘意难平">红尘意难平</button>
           <button class="filter-btn" data-filter="禁忌羁绊">禁忌羁绊</button>
+          <button class="filter-btn" data-filter="江湖配角">江湖配角</button>
         </div>
       </div>
       <div class="character-grid" id="character-grid"></div>
@@ -50,7 +73,7 @@
       <div class="faction-grid" id="faction-grid"></div>
     </section>
 
-    <!-- 剧情选段 -->
+    <!-- 试写选段 -->
     <section id="tab-chapters" class="tab-panel">
       <div class="section-header">
         <h2>剧情试写选段</h2>
@@ -71,10 +94,9 @@
   </div>
 
   <footer class="site-footer">
-    <p>《红尘奇缘·逍遥卷》共创设定档案库 · <span id="site-meta-version">v1.0</span></p>
+    <p>《红尘奇缘·逍遥卷》共创设定与连载档案库 · <span id="site-meta-version">v2.0</span></p>
   </footer>
 
-  <script src="assets/js/fallback-data.js"></script>
   <script src="assets/js/app.js"></script>
 </body>
 </html>

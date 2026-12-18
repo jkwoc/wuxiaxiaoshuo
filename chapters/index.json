@@ -1,0 +1,53 @@
+{
+  "updatedAt": "2026-12-19",
+  "items": [
+    {
+      "id": "01-yuhang-yetang",
+      "title": "选段一 · 余杭夜塘，纸伞惊鸿",
+      "stage": "余杭篇中后期",
+      "characters": "陆逍遥 × 公孙离",
+      "summary": "陆逍遥与公孙离被追截，避于荒郊野塘旁，月下逗乐间公孙离兴起起舞，“风情万种，实非良人”令陆逍遥彻底沉沦。",
+      "file": "01-yuhang-yetang.md"
+    },
+    {
+      "id": "02-yuye-cuyi",
+      "title": "选段二 · 雨夜茶香，醋意横生",
+      "stage": "故事中期",
+      "characters": "陆逍遥 × 公孙离（提及陈涵茹）",
+      "summary": "茶楼偶遇红衣宗师陈涵茹后，公孙离醋海翻波，借伞移形夺药撒气，修罗场里尽显少女娇俏与深情。",
+      "file": "02-yuye-cuyi.md"
+    },
+    {
+      "id": "03-duanya-qixue",
+      "title": "选段三 · 断崖泣血，红梅碎梦",
+      "stage": "故事后段",
+      "characters": "陆逍遥 × 公孙离",
+      "summary": "陆逍遥为护公孙离硬接毒掌坠入万丈山谷（由此失忆并开启奇遇），阿离掷伞欲殉情却被他弹回，痛彻心扉。",
+      "file": "03-duanya-qixue.md"
+    },
+    {
+      "id": "04-xianglan-pojie",
+      "title": "选段四 · 香兰破戒，禁忌沉沦",
+      "stage": "余杭篇结束后",
+      "characters": "陆逍遥 × 李梓柔",
+      "summary": "陆逍遥负伤归阁，二人维持了二十年的师徒防线在夜雨与沉水香中彻底崩塌，越界之后唯余缱绻深情。",
+      "file": "04-xianglan-pojie.md"
+    },
+    {
+      "id": "05-gaoge-duanxian",
+      "title": "选段五 · 高阁断弦，紫兰隐妒",
+      "stage": "中后期日常",
+      "characters": "李梓柔（远望陆逍遥、公孙离）",
+      "summary": "高阁之上目送陆逍遥与公孙离坦荡并肩于日光之下，李梓柔压抑着对少女芳华与无拘无束的嫉妒，指尖断弦。",
+      "file": "05-gaoge-duanxian.md"
+    },
+    {
+      "id": "06-qiuye-canmeng",
+      "title": "选段六 · 秋夜残梦，一声梓柔",
+      "stage": "大结局",
+      "characters": "陆逍遥 × 李梓柔",
+      "summary": "江湖尘埃落定，二人独处于香兰小筑最后一次交合，陆逍遥第一次唤她“梓柔”，她心满意足闭眼，此后归隐消失。",
+      "file": "06-qiuye-canmeng.md"
+    }
+  ]
+}
